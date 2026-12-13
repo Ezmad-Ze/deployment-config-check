@@ -1,0 +1,5 @@
+[
+  ["API_URL", "url"],
+  ["SERVICE_TOKEN", "string"],
+  ["PORT", "port"]
+]
